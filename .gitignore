@@ -1,0 +1,15 @@
+# Generated datasets — build your own, never commit them
+train.jsonl
+eval.jsonl
+data/
+
+# Training output
+out/
+checkpoints/
+merged/
+*.safetensors
+
+# Python
+__pycache__/
+*.pyc
+.venv/

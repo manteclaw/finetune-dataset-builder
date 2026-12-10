@@ -1,0 +1,10 @@
+# Only needed for train.py (build_dataset.py is stdlib-only).
+# Pinned loosely on purpose: unsloth pulls the matching trl/transformers/peft
+# stack for your torch build. Install with:
+#   pip install -r requirements.txt
+unsloth
+trl
+transformers>=4.51
+datasets
+accelerate
+huggingface_hub
